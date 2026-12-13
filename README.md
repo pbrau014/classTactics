@@ -40,4 +40,4 @@ Keep presence, capture progress and the score separate. Reaching the circle esta
 
 If holding the flag preserves a winning lead, chasing a departing opponent around an island can give away the entrance that made the lead possible. If the score is slipping, identify which objective could change the result before moving a player away.
 
-**Before you leave cover, finish this sentence.** “I’m taking this entrance because ___ can help me by ___, and I’ll turn back if ___.”
+**Before you leave cover, finish this sentence.** “I’m taking this entrance because \_\_\_ can help me by \_\_\_, and I’ll turn back if \_\_\_.”
