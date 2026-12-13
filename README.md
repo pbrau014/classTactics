@@ -1,24 +1,43 @@
-# classTactics
+# **Race for the Flag — Ship Class Tactics and the Art of Island Cover**
 
-An offline, interactive three-class playbook for World of Warships. The 70 lessons include 46 animated maps and 24 reference or decision figures.
+Your destroyer reaches the flag first. Your cruiser is close enough to look like support on the minimap. Then you notice the island between you. By the time the cruiser rounds it, will the capture still be yours to contest?
 
-## Open the playbook
+That question shapes the strategy. **Work backward from the moment the flag changes hands.** Decide what your team must see, which ship can help in time, and where the player inside the circle can go if the situation changes.
 
-Download [Three-Class-Playbook.html](dist/Three-Class-Playbook.html) using GitHub’s download button and open it locally in Chrome or Edge. Choose **Full screen** to fit the lesson to the display. Press **Esc** to leave full screen. During playback, move the pointer onto a map to pause and point at a marker for its explanation.
+## Give each ship a job
 
-[Printable edition](dist/Three-Class-Print.pdf) · [Complete offline package](src/Rollout/Three-Class-Package.zip) · [Change log](docs/Three-Class%20Tactical%20Playbook%20-%20Change%20Log.docx)
+| Ship class | Your job at the flag | What to check before committing |
+| --- | --- | --- |
+| **Destroyer (DD)** | Scout the entrance and decide when to contest the circle. | Can you still see the approach that matters? Can you leave if the other team arrives first? |
+| **Cruiser (CR)** | Keep the scout connected to the rest of the team. | From your side of the island, can you actually help at the circle? Tell the scout when you’ll be ready. |
+| **Battleship (BB)** | Watch the wider lane and back the entrance where your presence matters most. | If both entrances need help, which one can you reach in time? Tell the other group what it must cover on its own. |
 
-## Reproduce the edition
+Class gives you a starting job. Position decides whether you can do it. Two destroyers can contribute more by answering different questions. One checks whether the flag is contested. The other watches the far entrance for a change that could cut off the first player’s return.
 
-Use Node.js 22 or newer. From the repository root, run `npm run build` and `npm test`. No server is required. The build runs the edition assembler in src/Rollout and copies both deliverables to dist. The print PDF is a verified build input. To regenerate it after a lesson change, run `node paper.cjs` and then `python join.py` from src/Rollout using Playwright with Chrome and a project virtual environment with pypdf. Rebuild dist afterward.
+## Read both sides of the island
 
-For Python checks create a local .venv, activate it, install requirements.txt and run `python -m pytest -q`. The Wolfram notebook and trajectories are under src/Rollout/Model. See RULEBOOK.md for the exported reference and tolerance.
+Imagine a single flag with a narrow western gap and a longer eastern approach. A tall island shelters the western route. It also hides part of the circle from the cruiser waiting behind it.
 
-## Project files
+Compare the routes by asking three questions.
 
-- original contains the preserved input HTML. docs contains the original change log.
-- src/Slide-06 and src/Eight-Samples retain the trial and approved sample baseline.
-- src/Rollout contains editable lesson scripts, templates, GIFs, model, assembly scripts, browser tests, review records and release archive. Open Release-review.html locally beside its companion files.
-- dist contains only the standalone HTML and printable PDF.
+1. **What can I see?** Trace the edge of the island toward the flag. Mark where your view ends. A ship last seen there could have continued, stopped or turned back.
+2. **When can help arrive?** Compare the destroyer’s arrival at the circle with the cruiser’s first opportunity to help. The difference is how long the destroyer may have to contest alone.
+3. **Where can I turn back?** Find the last bend where you can still choose another route. Check whether the opposing team can reach that bend before you return.
 
-The diagrams use illustrative timing. Historical tests and intermediate outputs are retained for comparison. Local paths were removed from four archived negative-test logs.
+The longer eastern route can be the stronger opening when it keeps the scout and cruiser connected. The western gap becomes more attractive when the cruiser is already in position and the scout still has a way out.
+
+## Play the same flag from both teams
+
+**Green takes the western gap.** The destroyer checks the rim while the cruiser moves toward the opening. The battleship watches the eastern approach. If the cruiser reports a delay, the destroyer can keep watching from the bend and wait for a better moment to enter.
+
+**Red sees only the destroyer.** Green might be ready to capture, or the scout might be checking the gap alone. Red’s eastern player can keep watching the second entrance while the western player checks whether Green’s cruiser appears. Sending both players west would leave the eastern approach unobserved.
+
+Now change one fact. Green’s cruiser confirms it can help at the rim. Green has a reason to reconsider entering. Red has a reason to reassess the western gap **only when Red gets evidence of that change**. The two teams share a map, but each has a different view of the decision.
+
+## Know when the flag is enough
+
+Keep presence, capture progress and the score separate. Reaching the circle establishes presence. An opposing ship may interrupt progress. Check the game’s objective indicator and the next score update before calling the flag secure.
+
+If holding the flag preserves a winning lead, chasing a departing opponent around an island can give away the entrance that made the lead possible. If the score is slipping, identify which objective could change the result before moving a player away.
+
+**Before you leave cover, finish this sentence.** “I’m taking this entrance because ___ can help me by ___, and I’ll turn back if ___.”
