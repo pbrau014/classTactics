@@ -1,0 +1,26 @@
+chrome [
+  'Capture rim',
+  'Route A',
+  'Route B',
+  'Route A arrow',
+  'Route B arrow',
+  'Alternative — Route B',
+  'Shared start',
+  'Green destroyer',
+  'Read the map'
+]
+panel [ false, true, 12, 'READ THE MAP' ]
+[ false, true, 20 ]
+msedge [
+  'Capture rim',
+  'Route A',
+  'Route B',
+  'Route A arrow',
+  'Route B arrow',
+  'Alternative — Route B',
+  'Shared start',
+  'Green destroyer',
+  'Read the map'
+]
+panel [ false, true, 12, 'READ THE MAP' ]
+[ false, true, 20 ]

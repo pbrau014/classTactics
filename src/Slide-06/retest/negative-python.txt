@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "src\Slide-06\retest\fixture.py", line 6, in <module>
+    assert math.dist(f['start'],f['end'])==f['length']==f['arrival']==(6 if '--negative' in sys.argv else 5)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,166 @@
+{
+  "version": "159.0.4402.55",
+  "errors": [],
+  "external": [],
+  "opening": [
+    0,
+    false,
+    [
+      [
+        "StaticText",
+        "Green destroyer"
+      ],
+      [
+        "InlineTextBox",
+        "Green destroyer"
+      ],
+      [
+        "group",
+        "Green destroyer"
+      ]
+    ]
+  ],
+  "sizes": [
+    [
+      390,
+      390,
+      844,
+      4.7,
+      4.2,
+      4.4,
+      12,
+      false
+    ],
+    [
+      1024,
+      1024,
+      768,
+      12.3,
+      11.1,
+      11.7,
+      25,
+      false
+    ],
+    [
+      1440,
+      1440,
+      900,
+      17.3,
+      15.6,
+      16.5,
+      37,
+      false
+    ],
+    [
+      1920,
+      1920,
+      1080,
+      23,
+      20.7,
+      22,
+      51,
+      false
+    ],
+    [
+      3840,
+      3840,
+      2160,
+      46.1,
+      41.5,
+      44,
+      95,
+      false
+    ],
+    [
+      960,
+      960,
+      540,
+      11.5,
+      10.4,
+      11,
+      24,
+      false
+    ]
+  ],
+  "tab": [
+    "rim",
+    "a",
+    "b",
+    "aa",
+    "bb",
+    "bend",
+    "fork",
+    "dd",
+    "Route A"
+  ],
+  "changed": 1,
+  "confirm": [
+    1,
+    false,
+    ""
+  ],
+  "next": "reveal",
+  "revealed": [
+    1,
+    true,
+    [
+      [
+        "StaticText",
+        "Green destroyer"
+      ],
+      [
+        "InlineTextBox",
+        "Green destroyer"
+      ],
+      [
+        "group",
+        "Green destroyer"
+      ]
+    ]
+  ],
+  "reduced": [
+    130,
+    false
+  ],
+  "steps": [
+    428,
+    130,
+    131,
+    130
+  ],
+  "water": [
+    141,
+    141,
+    true,
+    "Read the map"
+  ],
+  "paused": [
+    false,
+    146
+  ],
+  "manual": [
+    false,
+    146
+  ],
+  "printRestore": [
+    false,
+    146,
+    true
+  ],
+  "retry": [
+    0,
+    -1,
+    false,
+    "BODY"
+  ],
+  "touch": [
+    980,
+    "Green destroyer",
+    "dd",
+    "11.76px"
+  ],
+  "touchWater": [
+    9,
+    false
+  ]
+}

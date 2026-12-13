@@ -1,0 +1,19 @@
+{
+  "html": "ce186d7bff1db228712661e52062b59055abcd308c279e1a23a3079d87f76d7c",
+  "pdf": "d9b9303369efabac3072f2eda0ebf19ba69dca947f776ad2864f9e508ccb6bfd",
+  "bytes": 21251697,
+  "entries": 122,
+  "sources": 78,
+  "lessons": 70,
+  "objects": 786,
+  "notePathTests": 34,
+  "p95WorstMs": [
+    672.4,
+    42,
+    20.8
+  ],
+  "warmMs": 77.9,
+  "intervals": 84,
+  "driftMs": 20,
+  "registrationErrorPx": 0.67
+}

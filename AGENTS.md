@@ -1,0 +1,1 @@
+Read RULEBOOK.md, BASE_LOCKED.md, BLUEPRINT.md, TRACKER.md, PLANS.md and TASKS.md before editing. Preserve the input and approval baselines. Work in src/Rollout, rebuild dist and verify both runtimes. Use a project-local .venv for Python. Run symbolic regeneration and agent tools inside the Ubuntu VirtualBox guest. Do not commit credentials or machine-local environments.

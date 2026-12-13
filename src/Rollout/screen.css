@@ -1,0 +1,22 @@
+@media screen{
+.nav [role=status]:empty{display:none}
+.nav #fullscreen{background:#bce9d9;color:#103348;border-color:#bce9d9}
+.nav #index{max-width:min(36vw,30em)}
+:root:fullscreen{overflow:auto;background:#f7f8f5}
+:root:fullscreen header{position:sticky;top:0;z-index:10}
+:root:fullscreen iframe{height:calc(100dvh - var(--header-space,7vh))}
+:root:fullscreen main{position:relative;margin-inline:auto}
+:root:fullscreen main:empty{display:none}
+:root:fullscreen main:has(.layout){padding-bottom:0}
+}
+@media screen and (min-width:950px) and (orientation:landscape){
+:root:fullscreen main{width:min(100vw,192vh);padding:.55vh 2vw;font-size:clamp(16px,min(1.13vw,2vh),46px)}
+:root:fullscreen main .layout{display:grid;grid-template-columns:minmax(0,1.73fr) minmax(0,1fr);gap:1.8vw}
+:root:fullscreen main.tall .layout{grid-template-columns:minmax(0,1.26fr) minmax(0,1fr)}
+:root:fullscreen main h1{font-size:1.85em;margin:.08em 0 .35em}
+:root:fullscreen main #zoom{display:none}
+:root:fullscreen main .view.large #chart{min-width:0}
+:root:fullscreen header{padding:.5vh 2vw;font-size:clamp(15px,1.05vw,40px)}
+}
+@media screen and (max-width:740px){.nav #index{min-width:100%}.nav button{font-size:14px;padding:.35em;white-space:nowrap}}
+@media print{main{zoom:1!important}}

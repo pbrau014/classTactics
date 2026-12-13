@@ -1,0 +1,9 @@
+const fs=require('fs'),get=n=>JSON.parse(fs.readFileSync(n+'.json','utf8').replace(/^\uFEFF/,'')),D=get('scenes'),L=get('islands'),M=get('motion'),P=get('paths');
+L[53]=['M62 56L173 30 276 77 239 144 118 154 46 114Z','M447 289L585 244 696 302 643 378 492 358Z'];
+(async()=>{let b=await require('playwright').chromium.launch({channel:'chrome'});try{let p=await b.newPage({viewport:{width:2304,height:1600}})
+for(let [n,[,,w,h,c,s]] of Object.entries(D)){
+let html='<style>*{margin:0}</style><svg width="2304" height="'+Math.round(2304*h/w)+'" viewBox="0 0 '+w+' '+h+'" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#bed5de" stroke-width=".7" fill="none"/></pattern></defs><rect width="100%" height="100%" fill="#dfedf1"/><rect width="100%" height="100%" fill="url(#g)"/>'+L[n].map((d,i)=>'<path class="land" d="'+d+'" stroke="#486754" stroke-linejoin="round" stroke-width="2.5" fill="'+(i%2?'#a9baaa':'#9eafa0')+'"/>').join('')+c.map(([a,x,y,r])=>'<circle fill="#fff9dd" cx="'+x+'" cy="'+y+'" r="'+r+'" stroke="#845d21" stroke-width="2.4" stroke-dasharray="6 5"/>').join('')+P[n].map((t,i)=>'<polyline points="'+t.map(r=>r.slice(1).join(',')).join(' ')+'" fill="none" stroke="'+(n==30&&i?'#b02f38':'#176596')+'" stroke-width="3.4" stroke-dasharray="8 4"/>').join('')+'</svg>';
+await p.setContent(html);
+let gap=await p.evaluate(({tracks,s})=>{let l=[...document.querySelectorAll('.land')];return [...tracks,...s.filter(a=>a.length===4).map(a=>[a.slice(1,3)])].map(t=>{let min=200;for(let el of l){for(let [x,y] of t)if(el.isPointInFill(new DOMPoint(x,y)))return -1;for(let i=0;i<=el.getTotalLength();i+=.75){let a=el.getPointAtLength(i);for(let [x,y] of t)min=Math.min(min,Math.hypot(x-a.x,y-a.y))}}return +min.toFixed(1)})},{tracks:M[n],s});console.log(n,gap);
+await p.locator('svg').screenshot({path:n+'base.png'})
+}}finally{await b.close()}})()

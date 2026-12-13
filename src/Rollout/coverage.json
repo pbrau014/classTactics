@@ -1,0 +1,710 @@
+[
+  {
+    "number": 1,
+    "host": 1,
+    "ids": [
+      1
+    ],
+    "format": "GIF",
+    "changes": "21  76  01  81",
+    "review": "Trace the first route to its own hull. Name a helper with the answer closed.     Key 51"
+  },
+  {
+    "number": 2,
+    "host": 2,
+    "ids": [
+      2
+    ],
+    "format": "GIF",
+    "changes": "76  01",
+    "review": "Match C to 1. Keep the question visible when the local explanation opens."
+  },
+  {
+    "number": 3,
+    "host": 3,
+    "ids": [
+      3
+    ],
+    "format": "GIF",
+    "changes": "75  22  76  02  81",
+    "review": "Inspect the break and each endpoint. Each explains a different relationship.     Key 51"
+  },
+  {
+    "number": 4,
+    "host": 4,
+    "ids": [
+      4
+    ],
+    "format": "fixed",
+    "changes": "73  15  51  03  23  76",
+    "review": "Read class, side, direction and stop marks in grayscale. Point to their real examples."
+  },
+  {
+    "number": 5,
+    "host": 5,
+    "ids": [
+      5
+    ],
+    "format": "GIF",
+    "changes": "52  75  04  22  76  81",
+    "review": "Trace both water gaps. Empty terrain must never return a ship tip.     Key 51"
+  },
+  {
+    "number": 6,
+    "host": 6,
+    "ids": [
+      6
+    ],
+    "format": "GIF",
+    "changes": "73  23  05  24  65  76",
+    "review": "Approve the neutral fork first. Test equal speed, entry, panel, exit and seeking.     Key 51"
+  },
+  {
+    "number": 7,
+    "host": 7,
+    "ids": [
+      7
+    ],
+    "format": "GIF",
+    "changes": "25  81",
+    "review": "At the crossing distinguish both named ends. No third tip belongs at the intersection.     Key 51"
+  },
+  {
+    "number": 8,
+    "host": 8,
+    "ids": [
+      8
+    ],
+    "format": "GIF",
+    "changes": "73  06  75  26  65  81",
+    "review": "Trace the edge and approach separately. A relationship must never move a ship.     Key 51"
+  },
+  {
+    "number": 9,
+    "host": 9,
+    "ids": [
+      9
+    ],
+    "format": "GIF",
+    "changes": "26  65  81",
+    "review": "Delay only the helper. The arrival event and readiness tip remain distinct.     Key 51"
+  },
+  {
+    "number": 10,
+    "host": 10,
+    "ids": [
+      10
+    ],
+    "format": "GIF",
+    "changes": "73  06  75  66  81",
+    "review": "Check each route owner. The blocked transfer stays unavailable at the wall.     Key 51"
+  },
+  {
+    "number": 11,
+    "host": 11,
+    "ids": [
+      11
+    ],
+    "format": "GIF",
+    "changes": "74  76  02",
+    "review": "Cover the answer. Locate the exit and identify which help still needs confirmation."
+  },
+  {
+    "number": 12,
+    "host": 12,
+    "ids": [
+      12
+    ],
+    "format": "GIF",
+    "changes": "07  80",
+    "review": "Read each job independently. The link identifies the unresolved dependency."
+  },
+  {
+    "number": 13,
+    "host": 13,
+    "ids": [
+      13
+    ],
+    "format": "GIF",
+    "changes": "73  75  27  08  07  80  81",
+    "review": "Verify cruiser clearance and exit. Toggle help without changing the terrain.     Key 51"
+  },
+  {
+    "number": 14,
+    "host": 14,
+    "ids": [
+      14
+    ],
+    "format": "GIF",
+    "changes": "75  08  07  70  80  81",
+    "review": "Inspect A, DD and cruiser at 1080p. No leader may hide the break.     Key 51"
+  },
+  {
+    "number": 15,
+    "host": 15,
+    "ids": [
+      15
+    ],
+    "format": "GIF",
+    "changes": "25  07  80  81",
+    "review": "Match each endpoint to its origin. Describe the outcome as conditional.     Key 51"
+  },
+  {
+    "number": 16,
+    "host": 16,
+    "ids": [
+      16
+    ],
+    "format": "fixed",
+    "changes": "52  76  07  80",
+    "review": "Read each edge as a relationship. No effect suggests a sailing course.     Key 51"
+  },
+  {
+    "number": 17,
+    "host": 17,
+    "ids": [
+      17
+    ],
+    "format": "GIF",
+    "changes": "75  28  76  02  57  80  81",
+    "review": "Change the arrangement. Preserve the same geography and task.     Key 51"
+  },
+  {
+    "number": 18,
+    "host": 18,
+    "ids": [
+      18
+    ],
+    "format": "GIF",
+    "changes": "75  29  67  81",
+    "review": "Verify what each group sees at A and B. Show the cost at the gap.     Key 51"
+  },
+  {
+    "number": 19,
+    "host": 19,
+    "ids": [
+      19
+    ],
+    "format": "GIF",
+    "changes": "75  09  57  80  81",
+    "review": "Check both flanks and the central BB. Two requests cannot spend the same reserve.     Key 51"
+  },
+  {
+    "number": 20,
+    "host": 20,
+    "ids": [
+      20
+    ],
+    "format": "GIF",
+    "changes": "75  30  64  60  78  81",
+    "review": "Test both sides of the deadline. Keep the cue tied to the observation.     Key 51"
+  },
+  {
+    "number": 21,
+    "host": 21,
+    "ids": [
+      21
+    ],
+    "format": "GIF",
+    "changes": "73  23  11  31",
+    "review": "Seek backward across contact. No tip or hidden label can reveal a later sighting.     Key 51"
+  },
+  {
+    "number": 22,
+    "host": 22,
+    "ids": [
+      22
+    ],
+    "format": "GIF",
+    "changes": "73  74  23  11  76  16  84",
+    "review": "Inspect time, hypothesis and unknown. Reveal the interpretation after the choice."
+  },
+  {
+    "number": 23,
+    "host": 23,
+    "ids": [
+      23
+    ],
+    "format": "GIF",
+    "changes": "73  23  75  10  11  54  76  81",
+    "review": "Hold the sighting fixed. Verify possible water routes and the rejected crossing.     Key 51"
+  },
+  {
+    "number": 24,
+    "host": 24,
+    "ids": [
+      24
+    ],
+    "format": "fixed",
+    "changes": "32  11  76  16",
+    "review": "A repeat report and independent evidence must have separate explanations."
+  },
+  {
+    "number": 25,
+    "host": 25,
+    "ids": [
+      25
+    ],
+    "format": "stepped",
+    "changes": "32  11  76  16",
+    "review": "Vary one fact. Update confidence without implying a measured probability."
+  },
+  {
+    "number": 26,
+    "host": 26,
+    "ids": [
+      26
+    ],
+    "format": "GIF",
+    "changes": "73  52  11  31  54  64  76",
+    "review": "Seek to the last observation. Hidden travel must have no active target.     Key 51"
+  },
+  {
+    "number": 27,
+    "host": 27,
+    "ids": [
+      27
+    ],
+    "format": "GIF",
+    "changes": "75  25  33  12  81",
+    "review": "Repair the clear path first. Inspect the stop and shared end in grayscale.     Key 51"
+  },
+  {
+    "number": 28,
+    "host": 28,
+    "ids": [
+      28
+    ],
+    "format": "GIF",
+    "changes": "74  37  76  16  61  78  79  84",
+    "review": "Change the objective mode. Keep the coastline and label the new rule."
+  },
+  {
+    "number": 29,
+    "host": 29,
+    "ids": [
+      29
+    ],
+    "format": "fixed",
+    "changes": "76  16",
+    "review": "Move the trigger earlier. Phases follow the event without implying equal intervals."
+  },
+  {
+    "number": 30,
+    "host": 30,
+    "ids": [
+      30,
+      31
+    ],
+    "format": "GIF",
+    "changes": "75  34  35  76  13  14  36  55  69  77  66  67  83  81  82",
+    "review": "Test three local replies. Reset the common state. Inspect both C approaches.     Key 51"
+  },
+  {
+    "number": 31,
+    "host": 32,
+    "ids": [
+      32,
+      33
+    ],
+    "format": "stepped",
+    "changes": "54  76  16  55  69  77  56  78",
+    "review": "Inspect four observation words. Only the observed group changes. Recheck fallback."
+  },
+  {
+    "number": 32,
+    "host": 34,
+    "ids": [
+      34
+    ],
+    "format": "stepped",
+    "changes": "76  16  58  80  84",
+    "review": "Compare silence and acceptance. The job cannot transfer on a request alone."
+  },
+  {
+    "number": 33,
+    "host": 35,
+    "ids": [
+      35
+    ],
+    "format": "fixed",
+    "changes": "74  62  76  16  84",
+    "review": "Separate clue, inference and correction. Check the selected row and figure agree."
+  },
+  {
+    "number": 34,
+    "host": 36,
+    "ids": [
+      36
+    ],
+    "format": "GIF",
+    "changes": "76  02  16  56  78",
+    "review": "Remove the helper. Keep a viable fallback or explicit stop beside the prompt."
+  },
+  {
+    "number": 35,
+    "host": 37,
+    "ids": [
+      37
+    ],
+    "format": "GIF",
+    "changes": "74  76  16",
+    "review": "Match fact, interpretation and assignment to three cues. Empty water stays silent."
+  },
+  {
+    "number": 36,
+    "host": 38,
+    "ids": [
+      38
+    ],
+    "format": "fixed",
+    "changes": "15  76  84",
+    "review": "Trace every numbered link to its purpose and accessible text."
+  },
+  {
+    "number": 37,
+    "host": 39,
+    "ids": [
+      39
+    ],
+    "format": "fixed",
+    "changes": "15  76  84",
+    "review": "Verify class, facing and the source of each mark. Identify historical scope."
+  },
+  {
+    "number": 38,
+    "host": 40,
+    "ids": [
+      40
+    ],
+    "format": "fixed",
+    "changes": "74  47  76  16  84",
+    "review": "Check each boundary label against what the example can establish."
+  },
+  {
+    "number": 39,
+    "host": 41,
+    "ids": [
+      41
+    ],
+    "format": "GIF",
+    "changes": "74  76  16  84",
+    "review": "Inspect sighting, block and unknown. No hidden position becomes visible."
+  },
+  {
+    "number": 40,
+    "host": 42,
+    "ids": [
+      42
+    ],
+    "format": "GIF",
+    "changes": "76  16",
+    "review": "Fit all five questions. Carry one forward to 43. Remove the false ending."
+  },
+  {
+    "number": 41,
+    "host": 43,
+    "ids": [
+      43
+    ],
+    "format": "fixed",
+    "changes": "74  47  15  84",
+    "review": "Use the carried question to choose a role. Explain the seven-place example."
+  },
+  {
+    "number": 42,
+    "host": 44,
+    "ids": [
+      44
+    ],
+    "format": "stepped",
+    "changes": "74  37  15  78",
+    "review": "Change the plan. The victory condition remains fixed and visible."
+  },
+  {
+    "number": 43,
+    "host": 45,
+    "ids": [
+      45
+    ],
+    "format": "fixed",
+    "changes": "15  84",
+    "review": "Count seven roles once. Each DD and cruiser keeps its own job."
+  },
+  {
+    "number": 44,
+    "host": 46,
+    "ids": [
+      46
+    ],
+    "format": "stepped",
+    "changes": "15  07  80",
+    "review": "Remove one duty. Verify the substitute and any job left open."
+  },
+  {
+    "number": 45,
+    "host": 47,
+    "ids": [
+      47
+    ],
+    "format": "GIF",
+    "changes": "74  38  17  80",
+    "review": "Step through the confirmation cue. Update only the affected duties."
+  },
+  {
+    "number": 46,
+    "host": 48,
+    "ids": [
+      48
+    ],
+    "format": "stepped",
+    "changes": "74  38  59  17  80",
+    "review": "Test both starting conditions and their common review point."
+  },
+  {
+    "number": 47,
+    "host": 49,
+    "ids": [
+      49
+    ],
+    "format": "stepped",
+    "changes": "38  17  80",
+    "review": "Trigger the exception. Change only the decision tied to that objective."
+  },
+  {
+    "number": 48,
+    "host": 50,
+    "ids": [
+      50
+    ],
+    "format": "stepped",
+    "changes": "38  59  17  80",
+    "review": "Interrupt the chain. Keep the observer visible when the next step disappears."
+  },
+  {
+    "number": 49,
+    "host": 52,
+    "ids": [
+      52,
+      51
+    ],
+    "format": "GIF",
+    "changes": "74  47  75  39  63  17  68",
+    "review": "Count three and four distinct jobs. Resolve the red arrow’s owner.     Key 51"
+  },
+  {
+    "number": 50,
+    "host": 53,
+    "ids": [
+      53
+    ],
+    "format": "GIF",
+    "changes": "64  17  40  68  80",
+    "review": "Step four events. Test the missing-reply bypass with no early result."
+  },
+  {
+    "number": 51,
+    "host": 54,
+    "ids": [
+      54
+    ],
+    "format": "stepped",
+    "changes": "17  60  78  80",
+    "review": "Move readiness across the deadline. Retire an expired option at the right time."
+  },
+  {
+    "number": 52,
+    "host": 55,
+    "ids": [
+      55
+    ],
+    "format": "GIF",
+    "changes": "75  41  68  67",
+    "review": "Check two cruiser assignments. Trace the observation path to its end outside B.     Key 51"
+  },
+  {
+    "number": 53,
+    "host": 56,
+    "ids": [
+      56
+    ],
+    "format": "GIF",
+    "changes": "41  78  84",
+    "review": "Interrupt the sequence. Update only the relevant owner and status marker."
+  },
+  {
+    "number": 54,
+    "host": 57,
+    "ids": [
+      57
+    ],
+    "format": "stepped",
+    "changes": "74  41  45  72  78",
+    "review": "Break the projected trend. Keep the forecast open when the trend is unknown."
+  },
+  {
+    "number": 55,
+    "host": 59,
+    "ids": [
+      59,
+      58
+    ],
+    "format": "GIF",
+    "changes": "73  75  42  63  18  57  70  61  79  80",
+    "review": "Open the mode variant at the required area. Inspect the three jobs and missing help.     Key 51"
+  },
+  {
+    "number": 56,
+    "host": 60,
+    "ids": [
+      60
+    ],
+    "format": "GIF",
+    "changes": "42  18  70  80",
+    "review": "Change the opposing route. Hold friendly positions fixed and recheck the bypass."
+  },
+  {
+    "number": 57,
+    "host": 61,
+    "ids": [
+      61
+    ],
+    "format": "GIF",
+    "changes": "74  43  18  61  79  80  84",
+    "review": "Distinguish ownership, contest and score. Keep uncertain results open."
+  },
+  {
+    "number": 58,
+    "host": 62,
+    "ids": [
+      62,
+      63
+    ],
+    "format": "GIF",
+    "changes": "75  43  18  84",
+    "review": "Compare presence and departure. Hide the follow-up if the contact stays.     Key 51"
+  },
+  {
+    "number": 59,
+    "host": 64,
+    "ids": [
+      64,
+      65
+    ],
+    "format": "GIF",
+    "changes": "73  03  75  44  18  58  71  80",
+    "review": "Seek across acceptance. Only the withdrawing marker moves. Check both owners.     Key 51"
+  },
+  {
+    "number": 60,
+    "host": 66,
+    "ids": [
+      66,
+      67
+    ],
+    "format": "stepped",
+    "changes": "74  76  16  45  72  60  78  84",
+    "review": "Vary trend and time separately. Keep a tie distinct from unknown information."
+  },
+  {
+    "number": 61,
+    "host": 68,
+    "ids": [
+      68
+    ],
+    "format": "GIF",
+    "changes": "73  53  03  75  46  12",
+    "review": "Trace both origins and the rejected segment. Check the shared endpoint.     Key 51"
+  },
+  {
+    "number": 62,
+    "host": 69,
+    "ids": [
+      69
+    ],
+    "format": "GIF",
+    "changes": "53  38  59  79  80",
+    "review": "Match 1–3 to distinct conditions. Keep the observer visible at narrow widths."
+  },
+  {
+    "number": 63,
+    "host": 70,
+    "ids": [
+      70
+    ],
+    "format": "GIF",
+    "changes": "74  47  53",
+    "review": "Match 4–6 to evidence. Keep forecast assumptions separate from facts."
+  },
+  {
+    "number": 64,
+    "host": 71,
+    "ids": [
+      71
+    ],
+    "format": "stepped",
+    "changes": "15  80",
+    "review": "Replace one missing function. Verify remaining jobs and identify the new gap."
+  },
+  {
+    "number": 65,
+    "host": 73,
+    "ids": [
+      73,
+      72
+    ],
+    "format": "GIF",
+    "changes": "74  37  75  48  63  19  14  45  72  60  56  78  83  79  82  84",
+    "review": "Test three conditions, swap same-class tips and verify the wide-lane label.     Key 51"
+  },
+  {
+    "number": 66,
+    "host": 74,
+    "ids": [
+      74
+    ],
+    "format": "GIF",
+    "changes": "74  48  19  79  84",
+    "review": "Retain 73’s IDs. Distinguish observation, interpretation and assignment."
+  },
+  {
+    "number": 67,
+    "host": 75,
+    "ids": [
+      75
+    ],
+    "format": "GIF",
+    "changes": "19  62  84",
+    "review": "Keep the viewpoint and time fixed. Test for outcome leaks by seeking and focus."
+  },
+  {
+    "number": 68,
+    "host": 76,
+    "ids": [
+      76
+    ],
+    "format": "fixed",
+    "changes": "74  15  20  79",
+    "review": "Follow the four-stage trail backward. Each choice leads to visible evidence."
+  },
+  {
+    "number": 69,
+    "host": 77,
+    "ids": [
+      77
+    ],
+    "format": "fixed",
+    "changes": "74  37  15  20  79  84",
+    "review": "Vary the plan without losing the objective, return cue or source credit."
+  },
+  {
+    "number": 70,
+    "host": 78,
+    "ids": [
+      78
+    ],
+    "format": "GIF",
+    "changes": "73  74  37  75  49  50  63  59  45  61  78  20  83  79  80  81  84",
+    "review": "Check all roles, close targets, seven sections, last line, cost and cold print.     Credit 15"
+  }
+]
