@@ -1,3 +1,5 @@
+https://discord.gg/n8uye3c4BA
+
 # **Race for the Flag — Ship Class Tactics and the Art of Island Cover**
 
 Your destroyer reaches the flag first. Your cruiser is close enough to look like support on the minimap. Then you notice the island between you. By the time the cruiser rounds it, will the capture still be yours to contest?
