@@ -1,3 +1,5 @@
+here is the current work i have done. you are welcome to clone this repo and use this file and its source for further development ... long live WoWs competitive play!!! https://github.com/pbrau014/classTactics/blob/main/dist/Three-Class-Playbook.html
+
 https://discord.gg/n8uye3c4BA
 
 # **Race for the Flag — Ship Class Tactics and the Art of Island Cover**
